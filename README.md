@@ -100,3 +100,5 @@ Databricks | AirFlow | Airbyte | DBT | AWS </div>
 <img src="{https://img.shields.io/badge/proton%20mail-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white}" /><a href="mailto:renan.crusco@pm.me">Email</a> | 
 
 <a href="https://linkedin.com/in/renancrusco">[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff)](#)</a>
+
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=12161955919&cover_image=true&theme=spotify-embed&show_offline=false&background_color=1f1f1f&interchange=false&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=false&mode=light)](https://github.com/kittinan/spotify-github-profile)
